@@ -7,6 +7,6 @@
 
 ## Basics:
 
-* `elan`: like pyenv which handles "compiler toolchains"
-* `lake`: build automaion like gradle or make
-* `lean` is typically triggered/invoked by tools rather than directly, like VSCode
+* `elan`: like pyenv which handles *compiler toolchains*
+* `lake`: build automaion like `gradle` or `make`
+* `lean` is typically triggered/invoked by tools rather than directly, like `VSCode`
