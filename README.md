@@ -2,8 +2,8 @@
 
 
 ## Resources:
-* See: https://lean-lang.org/functional_programming_in_lean/Introduction/#Functional-Programming-in-Lean--Introduction
-* Quickstart: https://lean-lang.org/lean4/doc/quickstart.html
+* *Intro*: https://lean-lang.org/functional_programming_in_lean/Introduction/#Functional-Programming-in-Lean--Introduction
+* *Quickstart*: https://lean-lang.org/lean4/doc/quickstart.html
 
 ## Basics:
 
